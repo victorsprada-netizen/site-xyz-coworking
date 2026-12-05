@@ -17,7 +17,7 @@ const contact = {
 
 const workingHours = [
   "Segunda à Sexta 8h às 18h30",
-  "Sábados 9h às 13h",
+  "Sábados — Mediante agendamento",
   "Acesso 24h para clientes com Face ID",
 ];
 

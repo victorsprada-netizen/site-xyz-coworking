@@ -16,8 +16,7 @@ const contact = {
 };
 
 const workingHours = [
-  "Segunda a sexta-feira das 8h às 22h",
-  "Sábados das 8h às 14h",
+  "Segunda a sexta-feira das 8h às 21h30",
   "Acesso 24h para clientes",
 ];
 
